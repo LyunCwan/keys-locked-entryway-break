@@ -1,20 +1,19 @@
 """Your Keys Locked Themselves Inside - One-Sentence Excuse: one sentence.
 
-Opening entry 2026-12-29 15:05 WIB, blind rounds 23:05 WIB 29 Dec /
-07:05 / 15:05 30 Dec: keys' grudge voice from the entryway table,
-dead-receipt and AA-battery detail, pocket-patting image, and the
-jeans-and-fridge history landing on the break punchline.
+Push entry 2026-12-30: round 1 ranked 2164/2221 with a long, winding
+entryway-table grudge, so this version is shorter and lands one clear
+joke: the keys are inside, the spare is with the ex, the landlord is on
+holiday, and the owner called a key hook too organised.
 """
 
 import os
 
 TEXT = (
-    "We watched from the entryway table, beside a dead receipt and one "
-    "AA battery, while you patted every pocket like you were frisking "
-    "yourself for a personality, and after yesterday's jeans and last "
-    "week's fridge, we simply needed the break."
+    "We are inside, your spare is with your ex and your landlord is on "
+    "holiday, because you said a key hook was 'too organised' and we "
+    "wanted to see how that worked out."
 )
-# gate: one sentence, 1..280 chars, verified locally (238 chars)
+# gate: one sentence, 1..280 chars, verified locally
 
 
 def main() -> None:
